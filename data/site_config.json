@@ -1,0 +1,9 @@
+{
+  "title": "Overleaf Research Wiki",
+  "subtitle": "A searchable index of research manuscripts, methods and research themes",
+  "github_user": "damarobe",
+  "github_repo": "overleaf-projects-wiki",
+  "last_connected_total": 855,
+  "noindex": true,
+  "about": "A metadata-only research directory. Manuscript source files and PDFs are not published in this repository."
+}

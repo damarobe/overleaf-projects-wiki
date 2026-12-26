@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.zip
+*.pdf
+*.tex
+*.bib
+.DS_Store
+*.log
+output/
+site/
